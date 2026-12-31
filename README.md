@@ -1,16 +1,46 @@
-## Hi there 👋
+# EasyRobotics – Industrial Robotics and Cobot Automation
 
-<!--
-**EasyRobotics-pvt/EasyRobotics-pvt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+EasyRobotics is a Danish manufacturer of modular robotic
+workstations designed for industrial automation, CNC machine
+tending, robotic palletizing and material handling.
 
-Here are some ideas to get you started:
+## Exploring Mobile Cobot Workstations for CNC Machine Tending
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+One of the challenges in manufacturing automation is adapting
+robotic systems to changing production requirements.
+
+Mobile cobot workstations allow manufacturers to reposition
+automation equipment between prepared production stations.
+
+### Engineering considerations
+
+- Robot reach and payload requirements
+- Workpiece positioning and gripper clearance
+- Robot mounting and workstation stability
+- Docking accuracy and repeatability
+- CNC machine communication
+- Collision detection and simulation
+
+### Featured Application – ProFeeder Flex
+
+ProFeeder Flex provides a mobile platform for collaborative
+robot applications, supporting organised parts handling,
+machine tending and repetitive pick-and-place operations.
+
+The workstation incorporates controller storage, configurable
+worktables and floor docking arrangements.
+
+[Explore ProFeeder Flex](https://easyrobotics.biz/product/profeeder-flex)
+
+## Areas of Interest
+
+- Industrial Robotics
+- Collaborative Robots
+- CNC Machine Tending
+- Robot Simulation
+- Robotic Palletizing
+- Python for Manufacturing Automation
+- ROS 2 and NVIDIA Isaac Sim
+
+We welcome technical discussions and knowledge sharing
+within the industrial robotics community.
