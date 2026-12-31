@@ -31,6 +31,8 @@ The workstation incorporates controller storage, configurable
 worktables and floor docking arrangements.
 
 [Explore ProFeeder Flex](https://easyrobotics.biz/product/profeeder-flex)
+<img width="1152" height="1536" alt="1779276082761 (1)" src="https://github.com/user-attachments/assets/96209306-cd23-4bba-91a1-419c732bc2cf" />
+
 
 ## Areas of Interest
 
